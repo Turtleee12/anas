@@ -1,0 +1,19 @@
+Muhannas - Frontend Developer CV
+
+Contact: muhannas@example.com
+Phone: +62 123 456 789
+
+Skills:
+- React
+- JavaScript
+- HTML/CSS
+- Vite
+- Git
+
+Experience:
+Frontend Developer at XYZ Company (2022-Present)
+- Developed responsive web applications using React
+- Collaborated with design team for UI/UX improvements
+
+Education:
+Bachelor of Computer Science, University of Example (2018-2022)
