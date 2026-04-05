@@ -1,5 +1,5 @@
 import React from "react";
-import heroImage from "../assets/herro.png";
+import heroImage from "../assets/hero.png";
 
 export default function About() {
   return (
